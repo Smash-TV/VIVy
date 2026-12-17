@@ -16,3 +16,5 @@
 - `src/vivy_neural/modules/` 放评价解析、多任务感知、冻结快照校验、LoRA 和融合门。对话只能依原话、对象和置信度校准突发与脆弱。入口和依赖见 [神经混合方案](docs/神经混合方案.md)。
 - `src/vivy_neural/utils/paths.py` 管理路径。训练只读 train 和 val，示例用 `tests/fixtures/neural/` 的原创合成行。禁止提交原文、访问凭据、个人数据、快照、模型权重与实验日志。
 - 从源码根目录执行 `python -m pip install -e ".[neural,test]"`、`python scripts/neural_demo.py` 和 `python -m pytest tests`。发布前执行 `python scripts/generate_manifest.py` 与 `python scripts/verify_snapshot.py`。
+
+- [哈克短剧](docs/jim-hacker/README.md)只使用独立的示例身份和伦敦时区。台词与初始评价是预设输入。改动示例时，用封版权重复核 `configs/jim_hacker_demo.json` 的两项校准读数，并核对分镜和末轮对照。

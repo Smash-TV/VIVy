@@ -4,6 +4,16 @@
 
 VIVy 是 **Valence-Integrated Volitional personalitY（效价整合的意志人格）**：Valence 指效价—唤醒情绪内核，Integrated 指情绪与意图、调节决策的整合，Volitional 指意图选择与调节，personalitY 指整体人格。
 
+## 对话演示 · [剩下的一成](docs/jim-hacker/README.md)
+
+投诉少了九成。哈克大臣刚要把这个数字写进演讲稿，秘书又想起一件事。
+
+[![Jim Hacker 听到好消息，准备把投诉减少写进演讲稿。点击阅读四轮对话。](docs/jim-hacker/01.jpg)](docs/jim-hacker/README.md)
+
+**[看完四轮对话和末轮对照](docs/jim-hacker/README.md)** · [查看竖版海报](docs/jim-hacker/poster.jpg) · [查看重放脚本](scripts/jim_hacker_demo.py)
+
+台词和初始情境评价预先写好。LeiyuFusion v4 校准感知读数，VIVy 逐轮计算效价、唤醒和 CAPS 意图。运行 `python scripts/jim_hacker_demo.py` 即可用缓存的读数重放，观察同一句话在有无上文时的差别。
+
 ## 先选一个实验
 
 | 想观察什么 | 入口 | 运行条件 |
@@ -11,7 +21,7 @@ VIVy 是 **Valence-Integrated Volitional personalitY（效价整合的意志人�
 | **第二版 · 神经混合**如何改变情境评价，再影响情绪与行为 | [方案和训练方法](docs/神经混合方案.md) · [演示](scripts/neural_demo.py) · [源码](src/vivy_neural/) | Python 3.11+ 与 PyTorch。字符版可离线使用 CPU，LoRA 另需本地中文底座 |
 | **第一版 · 规则基线**如何评分、提交和重放 | [命令行](scripts/vivy_cli.py) · [源码](src/gwen_agent/modules/personality_core/) | Python 3.9+ 标准库，原有命令和 SQLite 存储保持不变 |
 
-公开实验使用原创角色[澄音](docs/原创人设_澄音.md)。两个版本独立运行，不共用状态或数据库。下文第 3 至 7 节中的规则评分、单尺度恢复、提交和重放均描述第一版。
+默认角色是原创的[澄音](docs/原创人设_澄音.md)。Jim Hacker 仅出现在短剧示例中。两个版本独立运行，不共用状态或数据库。下文第 3 至 7 节中的规则评分、单尺度恢复、提交和重放均描述第一版。
 
 **[下载 LeiyuFusion v4 封版权重和查看加载示例](https://huggingface.co/SmashTV/VIVy-LeiyuFusion-v4)**。3.99 MB 的自训检查点包含 LoRA 增量、多任务头和融合门。运行时另需固定版本的中文底座。
 

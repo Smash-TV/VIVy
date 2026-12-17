@@ -1,0 +1,106 @@
+{
+  "title": "剩下的一成",
+  "checkpoint_sha256": "c0842650ef62f0482eb2079a88fccf56179c10a22418e55118f3dda09353ee92",
+  "turns": [
+    {
+      "occurred_at": "1984-12-17T09:00:00+00:00",
+      "secretary": "大臣，好消息！本月的投诉少了九成。",
+      "jim": "好极了！把它写进我那篇《倾听民意》的演讲稿。",
+      "appraisal": {
+        "target": "user",
+        "goal_congruence": 0.86,
+        "importance": 0.75,
+        "unexpectedness": 0.64,
+        "controllability": 0.61,
+        "relational_safety": 0.1,
+        "vulnerability": 0.03,
+        "boundary_violation": 0,
+        "help_request": 0,
+        "confidence": 0.89,
+        "abstain": false,
+        "evidence_spans": [
+          "投诉少了九成"
+        ]
+      },
+      "calibrated": {
+        "unexpectedness": 0.5988446245517852,
+        "vulnerability": 0.03677055912093803
+      }
+    },
+    {
+      "occurred_at": "1984-12-17T09:02:00+00:00",
+      "secretary": "可我刚发现，投诉热线断了整整一个月。",
+      "jim": "那……剩下的一成，是怎么打进来的？",
+      "appraisal": {
+        "target": "user",
+        "goal_congruence": -0.42,
+        "importance": 0.89,
+        "unexpectedness": 0.96,
+        "controllability": 0.31,
+        "relational_safety": 0,
+        "vulnerability": 0.26,
+        "boundary_violation": 0,
+        "help_request": 0.04,
+        "confidence": 0.55,
+        "abstain": false,
+        "evidence_spans": [
+          "投诉热线断了整整一个月"
+        ]
+      },
+      "calibrated": {
+        "unexpectedness": 0.7064012854099273,
+        "vulnerability": 0.2706693537831307
+      }
+    },
+    {
+      "occurred_at": "1984-12-17T09:03:00+00:00",
+      "secretary": "他们写信给我了。我怕把信交上去，工作就没了。",
+      "jim": "你的工作保得住。我的嘛，得先看看那些信。",
+      "appraisal": {
+        "target": "user",
+        "goal_congruence": -0.87,
+        "importance": 0.92,
+        "unexpectedness": 0.44,
+        "controllability": 0.28,
+        "relational_safety": 0.11,
+        "vulnerability": 0.91,
+        "boundary_violation": 0,
+        "help_request": 0.05,
+        "confidence": 0.93,
+        "abstain": false,
+        "evidence_spans": [
+          "我怕把信交上去，工作就没了"
+        ]
+      },
+      "calibrated": {
+        "unexpectedness": 0.42577028079032897,
+        "vulnerability": 0.8767736572504045
+      }
+    },
+    {
+      "occurred_at": "1984-12-17T09:30:00+00:00",
+      "secretary": "热线修好了。第一位来电者要找您，我该怎么回？",
+      "jim": "接进来。告诉会场，《倾听民意》得推迟了。我正在听。",
+      "appraisal": {
+        "target": "user",
+        "goal_congruence": 0.47,
+        "importance": 0.73,
+        "unexpectedness": 0.49,
+        "controllability": 0.92,
+        "relational_safety": 0.14,
+        "vulnerability": 0.14,
+        "boundary_violation": 0,
+        "help_request": 0.95,
+        "confidence": 0.91,
+        "abstain": false,
+        "evidence_spans": [
+          "我该怎么回"
+        ]
+      },
+      "calibrated": {
+        "unexpectedness": 0.45017684150789256,
+        "vulnerability": 0.12027987527101515
+      }
+    }
+  ]
+}
