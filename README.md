@@ -13,6 +13,8 @@ VIVy 是 **Valence-Integrated Volitional personalitY（效价整合的意志人�
 
 公开实验使用原创角色[澄音](docs/原创人设_澄音.md)。两个版本独立运行，不共用状态或数据库。下文第 3 至 7 节中的规则评分、单尺度恢复、提交和重放均描述第一版。
 
+**[下载 LeiyuFusion v4 封版权重和查看加载示例](https://huggingface.co/SmashTV/VIVy-LeiyuFusion-v4)**。3.99 MB 的自训检查点包含 LoRA 增量、多任务头和融合门。运行时另需固定版本的中文底座。
+
 ### 运行神经混合示例
 
 在克隆目录执行以下命令。示例用原创数据训练一个小模型，无需下载剧本或预训练权重。
