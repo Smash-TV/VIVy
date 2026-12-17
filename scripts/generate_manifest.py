@@ -11,6 +11,8 @@ MANIFEST_PATH = PROJECT_ROOT / "provenance" / "frozen_manifest.sha256"
 EXCLUDED_PREFIXES = (
     ".git/",
     "data/",
+    "models/",
+    "logs/",
     "tmp/",
     "results/",
     ".venv/",
@@ -50,7 +52,7 @@ def main() -> None:
         ):
             continue
         rows.append(f"{_hash_file(path)}  {relative}")
-    MANIFEST_PATH.write_text("\n".join(rows) + "\n", encoding="utf-8")
+    MANIFEST_PATH.write_bytes(("\n".join(rows) + "\n").encode("utf-8"))
     print(f"已写入 {len(rows)} 个冻结文件哈希：{MANIFEST_PATH}")
 
 

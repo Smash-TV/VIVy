@@ -5,3 +5,5 @@
 理论参考文献见 docs/personality_core/4_参考来源.md。参考文献、论文标题和外部链接用于学术归属，不表示本项目拥有被引用作品，MIT 许可不覆盖第三方作品本身。公开包不附带论文全文、外部角色素材或第三方模型权重。
 
 运行核心使用 Python 标准库；构建工具 setuptools 和可选测试依赖 pytest 由用户另行安装，各自遵循其原项目许可证。
+
+第二版实验可选用 PyTorch、Transformers、safetensors 及 Windows 时区数据 tzdata，由使用者另行安装。中文编码器为 [Johnson8187/Chinese-Emotion-Small](https://huggingface.co/Johnson8187/Chinese-Emotion-Small)，本仓库只登记固定版本和文件摘要。剧本《雷雨》、第三方模型、分词器及训练权重均未随仓库分发。示例数据为本次编写的合成文本和读数。

@@ -1,4 +1,5 @@
-VIVY-OPEN-0.1.0
-release_date=2026-10-23
+VIVY-OPEN-0.2.0
+release_date=2026-12-17
 config_version=2026.10.22-open-persona-v1
+neural_config_version=2026.12.17-open-neural-v1
 status=public-adaptation-not-personality-validated

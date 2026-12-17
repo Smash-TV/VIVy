@@ -44,6 +44,10 @@ tmp/*
 results/*
 !results/.gitkeep
 output/
+models/
+*.pt
+*.pth
+*.safetensors
 # 原始 Git 导出与补丁
 provenance/source_git_status.txt
 provenance/source_integration_diff.patch

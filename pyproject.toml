@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "vivy-failure-baseline-0"
-version = "0.1.0"
-description = "VIVY 人格内核第一份失败复现冻结工程"
+version = "0.2.0"
+description = "VIVy 人格内核研究，含第一版规则基线和可选神经混合实验"
 readme = "README.md"
 license = {file = "LICENSE"}
 authors = [{name = "Smash-TV"}]
@@ -13,11 +13,13 @@ requires-python = ">=3.9"
 dependencies = []
 
 [project.optional-dependencies]
-test = ["pytest==8.3.4"]
+test = ["pytest==8.3.4", "tzdata>=2024.1; sys_platform == 'win32'"]
+neural = ["torch>=2.6", "tzdata>=2024.1; sys_platform == 'win32'"]
+lora = ["torch>=2.6", "tzdata>=2024.1; sys_platform == 'win32'", "transformers>=4.57,<5", "safetensors>=0.4"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
-include = ["gwen_agent*"]
+include = ["gwen_agent*", "vivy_neural*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
