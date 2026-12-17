@@ -60,7 +60,7 @@
 ## 哪些是实测的？
 
 - **剧本和输入**预先写好，包括秘书和哈克的台词、时间、初始情境评价和原文证据。程序只把秘书的话作为事件输入。哈克的台词用来演示一种可能的表达。
-- **神经感知**使用 [LeiyuFusion v4](https://huggingface.co/SmashTV/VIVy-LeiyuFusion-v4) 在 CPU 上校准突发与脆弱两项读数。第二轮里，突发从 0.96 变为 0.7064，脆弱从 0.26 变为 0.2707。
+- **神经感知**使用 [VIVy v4](https://huggingface.co/SmashTV/VIVy-v4) 在 CPU 上校准突发与脆弱两项读数。第二轮里，突发从 0.96 变为 0.7064，脆弱从 0.26 变为 0.2707。
 - **连续情绪和行为**由第二版的 [step_personality](../../src/vivy_neural/core/runtime.py) 逐轮计算。短剧只替换角色身份和时区，沿用公开配置的人格参数。这组对照只能说明本例中的状态延续，无法据此判断模型能否模仿哈克。
 
 ## 本地重放
@@ -73,11 +73,11 @@ python scripts/jim_hacker_demo.py
 
 默认读取四轮已保存的神经校准值，在本机重新计算 V/A、意图和末轮对照。无需联网、模型文件或 API 密钥。
 
-要重新运行感知模型，请按[模型卡](https://huggingface.co/SmashTV/VIVy-LeiyuFusion-v4)准备中文底座和权重，再执行以下命令。
+要重新运行感知模型，请按[模型卡](https://huggingface.co/SmashTV/VIVy-v4)准备中文底座和权重，再执行以下命令。
 
 ```bash
 python -m pip install -e ".[lora]"
-python scripts/jim_hacker_demo.py --checkpoint models/lora/LeiyuFusion_LoRA_v4_20261208/LeiyuFusion_v4_120.pt
+python scripts/jim_hacker_demo.py --checkpoint models/lora/VIVy_LoRA_v4_20261208/VIVy_v4_120.pt
 ```
 
 脚本先核对权重 SHA-256，再逐轮比对模型读数与缓存。任一读数的绝对误差超过 0.0001 就会报错。[查看神经混合方案](../神经混合方案.md)

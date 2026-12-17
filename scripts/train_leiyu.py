@@ -246,7 +246,7 @@ def main(argv=None):
     if fusion is not None:
         saved.update(fusion_classification="teacher", fusion_state=fusion)
     directory, path = build_model_artifact_paths(
-        "LeiyuFusion" if fusion is not None else "Leiyu",
+        "VIVy" if fusion is not None else "Leiyu",
         args.version,
         FUSION_EPOCHS if fusion is not None else saved["epoch"],
         is_lora=args.encoder == "lora",

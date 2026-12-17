@@ -12,7 +12,7 @@ VIVy 是 **Valence-Integrated Volitional personalitY（效价整合的意志人�
 
 **[看完四轮对话和末轮对照](docs/jim-hacker/README.md)** · [查看竖版海报](docs/jim-hacker/poster.jpg) · [查看重放脚本](scripts/jim_hacker_demo.py)
 
-台词和初始情境评价预先写好。LeiyuFusion v4 校准感知读数，VIVy 逐轮计算效价、唤醒和 CAPS 意图。运行 `python scripts/jim_hacker_demo.py` 即可用缓存的读数重放，观察同一句话在有无上文时的差别。
+台词和初始情境评价预先写好。VIVy v4 校准感知读数，人格内核逐轮计算效价、唤醒和 CAPS 意图。运行 `python scripts/jim_hacker_demo.py` 即可用缓存的读数重放，观察同一句话在有无上文时的差别。
 
 ## 先选一个实验
 
@@ -23,7 +23,7 @@ VIVy 是 **Valence-Integrated Volitional personalitY（效价整合的意志人�
 
 默认角色是原创的[澄音](docs/原创人设_澄音.md)。Jim Hacker 仅出现在短剧示例中。两个版本独立运行，不共用状态或数据库。下文第 3 至 7 节中的规则评分、单尺度恢复、提交和重放均描述第一版。
 
-**[下载 LeiyuFusion v4 封版权重和查看加载示例](https://huggingface.co/SmashTV/VIVy-LeiyuFusion-v4)**。3.99 MB 的自训检查点包含 LoRA 增量、多任务头和融合门。运行时另需固定版本的中文底座。
+**[下载 VIVy v4 封版权重和查看加载示例](https://huggingface.co/SmashTV/VIVy-v4)**。3.99 MB 的自训检查点包含 LoRA 增量、多任务头和融合门。运行时另需固定版本的中文底座。
 
 ### 运行神经混合示例
 

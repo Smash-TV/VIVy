@@ -29,7 +29,7 @@ def test_train_and_reload_fusion(tmp_path, monkeypatch, oof_args):
             str(DATA / "teacher.jsonl"),
         ]
     )
-    assert checkpoint.name == "LeiyuFusion_v1_120.pt"
+    assert checkpoint.name == "VIVy_v1_120.pt"
     model, encode = restore_perception(checkpoint, "cpu")
     output = model(encode([{"utterance": "今天也一起散步吗？"}]))
     assert torch.isfinite(output["appraisal"]).all()
